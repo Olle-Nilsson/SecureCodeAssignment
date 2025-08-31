@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script type="module" src="./accounts.js" defer></script>
+    <script type="module" src="./todoItems.js" defer></script>
+
+    <link rel="stylesheet" href="./home.css">
+
+    <title>Todo</title>
+</head>
+<body>
+    <main>
+        <article>
+            <form id="login-form">
+                <label for="loginEmail">Email:</label>
+                <input type="text" name="loginEmail" id="loginEmail">
+                <br>
+                <label for="loginPassword">Password:</label>
+                <input type="password" name="loginPassword" id="loginPassword">
+                <br>
+                <input type="submit" value="Login">
+            </form>
+        </article>
+        <article>
+            <form id="register-form">
+                <label for="registerEmail">Email:</label>
+                <input type="text" name="registerEmail" id="registerEmail">
+                <br>
+                <label for="registerFirstName">First Name:</label>
+                <input type="text" name="registerFirstName" id="registerFirstName">
+                <br>
+                <label for="registerLastName">Last Name:</label>
+                <input type="text" name="registerLastName" id="registerLastName">
+                <br>
+                <label for="registerPassword">Password:</label>
+                <input type="password" name="registerPassword" id="registerPassword">
+                <br>
+                <input type="submit" value="Register">
+            </form>
+        </article>
+        <article>
+            <form id="add-todo-item">
+                <label for="todoValue">Todo:</label>
+                <input type="text" name="todoValue" id="todoValue">
+                <br>
+                <input type="submit" value="Add">
+            </form>
+            <button id="load-todo-items">Load TodoItems</button>
+            <ul id="todo-item-list"></ul>
+        </article>
+        <article>
+            <button id="logout">Logout</button>
+            
+        </article>
+    </main>
+</body>
+</html>
